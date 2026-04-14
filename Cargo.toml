@@ -1,0 +1,3 @@
+[workspace]
+members = ["svg-halftone-lib", "svg-halftone-wasm"]
+resolver = "2"

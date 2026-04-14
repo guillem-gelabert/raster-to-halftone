@@ -1,0 +1,17 @@
+{
+  "name": "svg-halftone-wasm",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "svg_halftone_wasm_bg.wasm",
+    "svg_halftone_wasm.js",
+    "svg_halftone_wasm_bg.js",
+    "svg_halftone_wasm.d.ts"
+  ],
+  "main": "svg_halftone_wasm.js",
+  "types": "svg_halftone_wasm.d.ts",
+  "sideEffects": [
+    "./svg_halftone_wasm.js",
+    "./snippets/*"
+  ]
+}
